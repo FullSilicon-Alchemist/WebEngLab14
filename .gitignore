@@ -6,7 +6,7 @@ client/dist/
 # Environment & local DB data
 .env
 server/.env
-data/
+/data/
 
 # OS & editor files
 .DS_Store
