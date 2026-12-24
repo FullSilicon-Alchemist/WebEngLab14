@@ -1,0 +1,21 @@
+# Dependencies & build output
+node_modules/
+client/dist/
+*.log
+
+# Environment & local DB data
+.env
+server/.env
+data/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/
+
+# Course handouts / submission binaries
+*.zip
+*.docx
+*.pdf
